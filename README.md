@@ -1,16 +1,16 @@
-# 🎬 Movie API
+# Movie API
 
 A full-stack web application for browsing movies, watching trailers, and leaving reviews. Built with a **Spring Boot** REST API backend, a **React** frontend, and **MongoDB Atlas** as the database. 10 movies are pre-seeded into the database via a JSON file.
 
 ---
 
-## 📸 Overview
+## Overview
 
 Users can browse a movie carousel, click into any film to watch its YouTube trailer, and navigate to a dedicated reviews page where they can read and submit reviews. Each review is saved to MongoDB and linked back to its movie via a document reference.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 | Technology | Version | Purpose |
@@ -35,7 +35,7 @@ Users can browse a movie carousel, click into any film to watch its YouTube trai
 
 ---
 
-## ✨ Features
+## Features
 
 - **Movie Carousel** — browse all 10 pre-seeded movies with backdrop images, poster thumbnails, and titles
 - **Trailer Playback** — click the play button on any movie to watch its YouTube trailer in a full-page player
@@ -45,7 +45,7 @@ Users can browse a movie carousel, click into any film to watch its YouTube trai
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── backend/
@@ -79,7 +79,7 @@ Users can browse a movie carousel, click into any film to watch its YouTube trai
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -140,7 +140,7 @@ The app will be available at `http://localhost:3000`.
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 Base URL: `http://localhost:8080`
 
@@ -179,7 +179,7 @@ Base URL: `http://localhost:8080`
 
 ---
 
-## 🗄️ Data Models
+## Data Models
 
 **Movie** — stored in the `movies` collection
 
@@ -204,7 +204,7 @@ Base URL: `http://localhost:8080`
 
 ---
 
-## 🔒 Environment Variables
+## Environment Variables
 
 Never commit your `.env` file. Use `.env.example` as a reference:
 
