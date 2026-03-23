@@ -1,0 +1,2 @@
+spring.data.mongodb.database=<DATABASE>
+spring.data.mongodb.uri=mongodb+srv://<USERNAME>:<PASSWORD>@<CLUSTER>.mongodb.net
