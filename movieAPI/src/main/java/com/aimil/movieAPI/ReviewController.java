@@ -9,7 +9,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/reviews")
-@CrossOrigin(origins = "*")
+//@CrossOrigin(origins = "*")
 
 public class ReviewController {
 
