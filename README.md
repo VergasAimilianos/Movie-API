@@ -10,12 +10,19 @@ Users can browse a movie carousel, click into any film to watch its YouTube trai
 
 ---
 
+## Live Demo
+
+- **Frontend:** [https://movie-api-n4si.onrender.com](https://movie-api-n4si.onrender.com)
+- **Backend API:** [https://movie-api-ejom.onrender.com](https://movie-api-ejom.onrender.com)
+  
+---
+
 ## Tech Stack
 
 ### Backend
 | Technology | Version | Purpose |
 |---|---|---|
-| Java | 25 | Language |
+| Java | 21 | Language |
 | Spring Boot | 4.0.3 | REST API framework |
 | Spring Data MongoDB | — | MongoDB integration |
 | Lombok | — | Boilerplate reduction |
@@ -111,8 +118,10 @@ Create a `.env` file in the `backend/` directory based on the provided template:
 
 ```
 MONGO_DATABASE=moviedb
+MONGO_USERNAME=your_username
 MONGO_PASSWORD=your_password
 MONGO_CLUSTER=your-cluster.mongodb.net
+FRONTEND_URL=http://localhost:3000
 ```
 
 Then run the backend:
@@ -130,7 +139,7 @@ The API will be available at `http://localhost:8080`.
 
 ```bash
 cd frontend
-npm install
+npm install --legacy-peer-deps
 npm start
 ```
 
