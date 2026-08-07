@@ -13,7 +13,6 @@ Users can browse a movie carousel, click into any film to watch its YouTube trai
 ## Live Demo
 
 - **Frontend:** [https://movie-api-n4si.onrender.com](https://movie-api-n4si.onrender.com)
-- **Backend API:** [https://movie-api-ejom.onrender.com](https://movie-api-ejom.onrender.com)
   
 ---
 
@@ -219,6 +218,8 @@ Never commit your `.env` file. Use `.env.example` as a reference:
 
 ```
 MONGO_DATABASE=
+MONGO_USERNAME=
 MONGO_PASSWORD=
 MONGO_CLUSTER=
+FRONTEND_URL=
 ```
